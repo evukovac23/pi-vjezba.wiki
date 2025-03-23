@@ -75,7 +75,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator       | FZ-1 |
 |-|-|
-| Zahtjev             | Sustav će omogućiti unos prijava djece za upis, uključujući šifru, ime i prezime djeteta i ostvareni broj bodova. |
+| Zahtjev             | Sustav će omogućiti unos prijava djece za upis s jedinstvenom šifrom, imenom i prezimenom djeteta te ostvarenim brojem bodova. |
 | Obrazloženje        | Olakšava evidenciju te izbjegava potrebu za papirnatim dokumentima i Excel tablicama. |
 | Način provjere      | Popis prijavljene djece treba biti vidljiv u sustavu. |
 | Prioritet [1-5]     | 2 |
@@ -84,7 +84,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-2 |
 |-|-|
-| Zahtjev | Sustav će omogućiti automatsko rangiranje prijave prema broju bodova. |
+| Zahtjev | Sustav će omogućiti rangiranje prijave djece prema ostvarenim bodovima. |
 | Obrazloženje | Rangiranje olakšava odlučivanje koje dijete će upisati vrtić ovisno o ograničenim kapacitetima. |
 | Način provjere | Lista prijava prikazuje djecu sortiranu po broju bodova. |
 | Prioritet [1-5] | 1 |
@@ -93,7 +93,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-3 |
 |-|-|
-| Zahtjev | Sustav će omogućiti upis djece u skupine prema dobi i broju slobodnih mjesta u skupini. |
+| Zahtjev | Sustav će omogućiti upis djece u skupine prema definiranim dobnim kategorijama i broju slobodnih mjesta. |
 | Obrazloženje | Potrebno je automatizirati raspored djece u skupine ovisno o pravilima i kapacitetima. |
 | Način provjere | Dijete se može upisati samo u skupinu odgovarajuće dobne grupe ovisno slobodnim mjestima. |
 | Prioritet [1-5] | 1 |
@@ -102,7 +102,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-4 |
 |-|-|
-| Zahtjev | Sustav će omogućiti automatsko prebacivanje djece ispod bodovnog praga na listu čekanja. |
+| Zahtjev | Sustav će omogućiti prebacivanje djece ispod bodovnog praga na listu čekanja. |
 | Obrazloženje | Potrebna je evidencija djece koja trenutno ne mogu upisati vrtić. |
 | Način provjere | Djeca koja nisu upisana trebaju biti zapisana u listi čekanja. |
 | Prioritet [1-5] | 2 |
@@ -111,7 +111,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-5 |
 |-|-|
-| Zahtjev | Sustav će omogućiti kreiranje i ažuriranje dječjih skupina po određenom kapacitetu. |
+| Zahtjev | Sustav će omogućiti kreiranje i ažuriranje dječjih skupina uz definiranje maksimalnog broja djece u svakoj skupini. |
 | Obrazloženje | S obzirom da se kapaciteti mogu mijenjati (radi proširenja, smanjenja ili promjene lokacije vrtića) skupine se trebaju ograničiti ovisno o trenutnim kapacitetima. |
 | Način provjere | Nakon unosa ili izmjene skupina se prikazuje s definiranim kapacitetom. |
 | Prioritet [1-5] | 3 |
@@ -238,7 +238,7 @@ U budućim verzijama planirana je realizacija preostalih zahtjeva:
 
 # 4. NEFUNKCIONALNI ZAHTJEVI
 ## 4.1. Izgled softvera
-* NFZ-1 – Sustav će korisničku interakciju omogućiti putem grafičkog sučelja prilagođenog osobama bez naprednog tehničkog predznanja.
+* NFZ-1 – Sustav će koristiti grafičko sučelje s intuitivnim navigacijskim elementima i opisima funkcija jednostavnim jezikom.
 
 * NFZ-2 – Sustav će koristiti topao, jednostavan i pregledan vizualni stil s naglaskom na pastelne boje, čitljive fontove i konzistentne elemente sučelja.
 
@@ -252,7 +252,7 @@ U budućim verzijama planirana je realizacija preostalih zahtjeva:
 
 
 ## 4.3. Performanse softvera
-* NFZ-6 – Sustav će izvršavati sve standardne operacije (unos, dohvat, filtriranje, generiranje računa) unutar 2 sekunde.
+* NFZ-6 – Sustav će izvršavati standardne operacije (unos, dohvat, filtriranje, generiranje računa) s prosječnim vremenom odziva do 2 sekunde.
 
 * NFZ-7 – Sustav će pohraniti do 200 zapisa djece i zaposlenika bez vidljivog usporavanja performansi.
 
