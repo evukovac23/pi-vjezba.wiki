@@ -233,40 +233,55 @@ U budućim verzijama planirana je realizacija preostalih zahtjeva:
 * FZ-12 – Sustav će omogućiti odgojiteljicama unos mjesečnog plana aktivnosti za skupinu te označavanje stavki kao realiziranih.
 
 
+***
+
 
 # 4. NEFUNKCIONALNI ZAHTJEVI
 ## 4.1. Izgled softvera
 NFZ-1 – Sustav će korisničku interakciju omogućiti putem grafičkog sučelja prilagođenog osobama bez naprednog tehničkog predznanja.
+
 NFZ-2 – Sustav će koristiti topao, jednostavan i pregledan vizualni stil s naglaskom na pastelne boje, čitljive fontove i konzistentne elemente sučelja.
 
 
 ## 4.2. Upotrebljivost softvera
 NFZ-3 – Sustav će omogućiti jednostavno korištenje s minimalnom krivuljom učenja, tako da korisnik može samostalno koristiti aplikaciju bez potrebe za dodatnom edukacijom.
+
 NFZ-4 – Sustav će biti lokaliziran na hrvatski jezik i koristiti pojmove prilagođene kontekstu dječjeg vrtića.
+
 NFZ-5 – Sustav će omogućiti unos podataka i navigaciju kroz aplikaciju s minimalnim brojem klikova i jasnim povratnim porukama korisniku.
 
 
 ## 4.3. Performanse softvera
 NFZ-6 – Sustav će izvršavati sve standardne operacije (unos, dohvat, filtriranje, generiranje računa) unutar 2 sekunde.
+
 NFZ-7 – Sustav će pohraniti do 200 zapisa djece i zaposlenika bez vidljivog usporavanja performansi.
+
 NFZ-8 – Sustav će osigurati točnost obračuna podataka bez gubitka informacija prilikom više uzastopnih izmjena.
 
 
 ## 4.4. Izvođenje softvera i okruženje
 
 NFZ-9 – Sustav će raditi na lokalnim računalima s operativnim sustavom Windows 10 ili novijim.
+
 NFZ-10 – Sustav neće zahtijevati mrežnu povezanost niti rad s drugim informacijskim sustavima.
+
 NFZ-11 – Sustav će funkcionirati u standardnim uredskim uvjetima bez posebnih zahtjeva za hardverom.
 
 
 ## 4.5. Sigurnost i privatnost
 NFZ-12 – Sustav će omogućiti pristup samo ovlaštenim korisnicima putem korisničkog imena i lozinke.
+
 NFZ-13 – Sustav će poštivati sve odredbe Opće uredbe o zaštiti podataka (GDPR) pri pohrani i obradi osobnih podataka.
+
 NFZ-14 – Sustav će čuvati sve podatke lokalno, bez slanja ili sinkronizacije s vanjskim servisima.
 
 
 ## 4.6. Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+
+
+***
+
 
 # 5. SKICE ZASLONA
 
