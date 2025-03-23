@@ -1,11 +1,11 @@
 # Specifikacija softverskih zahtjeva za LittleHorizons
 
-<p align="right">
+
 Kolegij: Programsko inženjerstvo<br>
 Akademska godina: 2024/2025<br>
 Autor: Emanuel Vukovac<br>
 Datum: 23.3.2025<br>
-</p>
+
 
 # 1. Uvod
 ## 1.1. Svrha
