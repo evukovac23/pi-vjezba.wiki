@@ -94,7 +94,7 @@ Nisu identificirani dodatni zahtjevi.
 | Identifikator | FZ-3 |
 |-|-|
 | Zahtjev | Sustav će omogućiti upis djece u skupine prema definiranim dobnim kategorijama i broju slobodnih mjesta. |
-| Obrazloženje | Potrebno je automatizirati raspored djece u skupine ovisno o pravilima i kapacitetima. |
+| Obrazloženje | Potrebno je rasporediti djecu u skupine ovisno o pravilima i kapacitetima. |
 | Način provjere | Dijete se može upisati samo u skupinu odgovarajuće dobne grupe ovisno slobodnim mjestima. |
 | Prioritet [1-5] | 1 |
 | Izvor/Porijeklo | Korisnički zahtjevi za Softver za dječji vrtić |
