@@ -147,7 +147,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-9 |
 |-|-|
-| Zahtjev | Sustav će omogućiti automatsko generiranje mjesečnih računa na temelju vrste skupine, prisutnosti djeteta i statusa djeteta s teškoćama u razvoju. |
+| Zahtjev | Sustav će omogućiti automatsko generiranje mjesečnih računa na temelju vrste skupine (jaslična, mlađa, srednja, starija), prisutnosti djeteta i statusa djeteta s teškoćama u razvoju. |
 | Obrazloženje | Računi se moraju izdavati točno i bez potrebe za ručnom obradom za svako pojedino dijete. |
 | Način provjere | Generirani računi prikazuju ispravne iznose i sve bitne podatke. |
 | Prioritet [1-5] | 2 |
