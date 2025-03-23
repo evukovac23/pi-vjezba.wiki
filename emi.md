@@ -120,7 +120,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-6 |
 |-|-|
-| Zahtjev | Sustav će omogućiti pregled popisa upisane djece u skupinama uz filtriranje prema kriterijima. |
+| Zahtjev | Sustav će omogućiti pregled popisa upisane djece u skupinama uz filtriranje prema prezimenu, dobnoj skupini, broju bodova i status upisa. |
 | Obrazloženje | Sustav treba omogućiti ravnateljici pronalazak informacija o djeci na temelju zadanih filtera. |
 | Način provjere | Rezultati filtriranja odgovaraju unesenim kriterijima (npr. šifra, skupina, ime, prezime, broj bodova). |
 | Prioritet [1-5] | 2 |
@@ -147,7 +147,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-9 |
 |-|-|
-| Zahtjev | Sustav će omogućiti automatsko generiranje mjesečnih računa na temelju vrste skupine, poteškoćama djeteta i prisutnosti. |
+| Zahtjev | Sustav će omogućiti automatsko generiranje mjesečnih računa na temelju vrste skupine, prisutnosti djeteta i statusa djeteta s teškoćama u razvoju. |
 | Obrazloženje | Računi se moraju izdavati točno i bez potrebe za ručnom obradom za svako pojedino dijete. |
 | Način provjere | Generirani računi prikazuju ispravne iznose i sve bitne podatke. |
 | Prioritet [1-5] | 2 |
@@ -156,7 +156,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-10 |
 |-|-|
-| Zahtjev | Sustav će omogućiti automatsko smanjenje iznosa računa za 1 EUR po danu u slučaju da je dijete bilo odsutno. |
+| Zahtjev | Sustav će omogućiti automatsko smanjenje iznosa računa za 1 EUR po danu u slučaju da je dijete bilo odsutno tijekom redovitih dana boravka (osim praznika). |
 | Obrazloženje | Važno je izdati račun s točnim iznosom ovisno o odsutnosti djeteta. |
 | Način provjere | Umanjenje po danu se uračunava u iznos računa u skladu s evidencijom dolazaka. |
 | Prioritet [1-5] | 3 |
@@ -174,7 +174,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-12 |
 |-|-|
-| Zahtjev | Sustav će omogućiti odgojiteljicama unos mjesečnog plana aktivnosti za skupinu te označavanje stavki kao realiziranih. |
+| Zahtjev | Sustav će omogućiti odgojiteljicama unos mjesečnog plana aktivnosti za skupinu uključujući aktivnosti poput učenja boja, izrade kostima, pečenja kolača i odlazaka u knjižnicu te označavanje stavki kao realiziranih. |
 | Obrazloženje | Planiranje i praćenje aktivnosti osigurava bolju organizaciju rada. |
 | Način provjere | Aktivnosti su vidljive unutar plana i moguće ih je označiti kao realizirane. |
 | Prioritet [1-5] | 4 |
@@ -201,7 +201,7 @@ Nisu identificirani dodatni zahtjevi.
 
 | Identifikator | FZ-15 |
 |-|-|
-| Zahtjev | Sustav će omogućiti odgojiteljicama slanje obavijesti roditeljima o aktivnostima u skupini putem e-maila.|
+| Zahtjev | Sustav će omogućiti odgojiteljicama slanje obavijesti roditeljima putem e-maila o aktivnostima u skupini, uključujući planirane aktivnosti (npr. izleti, roditeljski sastanci) i promjene u rasporedu.|
 | Obrazloženje | Potrebno je omogućiti odgojiteljicama efikasno komuniciranje s roditeljima.|
 | Način provjere | Provjeriti da li se obavijesti mogu slati i primati putem e-maila.|
 | Prioritet [1-5] | 3 |
@@ -211,12 +211,12 @@ Nisu identificirani dodatni zahtjevi.
 
 ## 3.1. Dinamika realizacije zahtjeva
 U inicijalnoj verziji softvera bit će realizirani zahtjevi najvišeg i visokog prioriteta (prioritet 1 i 2). To uključuje:
-* FZ-1 – Sustav će omogućiti unos prijava djece za upis u pedagošku godinu, uključujući šifru, ime i prezime djeteta te ostvareni broj bodova.
-* FZ-2 – Sustav će omogućiti automatsko rangiranje prijave prema broju bodova.
-* FZ-3 – Sustav će omogućiti upis djece u skupine prema dobi i broju slobodnih mjesta u skupini.
-* FZ-4 – Sustav će omogućiti automatsko prebacivanje djece ispod bodovnog praga na listu čekanja.
-* FZ-6 – Sustav će omogućiti pregled popisa upisane djece u skupinama uz filtriranje prema kriterijima.
-* FZ-9 – Sustav će omogućiti automatsko generiranje mjesečnih računa na temelju vrste skupine, poteškoćama djeteta i prisutnosti.
+* FZ-1 – Sustav će omogućiti unos prijava djece za upis s jedinstvenom šifrom, imenom i prezimenom djeteta te ostvarenim brojem bodova.
+* FZ-2 – Sustav će omogućiti rangiranje prijave djece prema ostvarenim bodovima.
+* FZ-3 – Sustav će omogućiti upis djece u skupine prema definiranim dobnim kategorijama i broju slobodnih mjesta.
+* FZ-4 – Sustav će omogućiti prebacivanje djece ispod bodovnog praga na listu čekanja.
+* FZ-6 – Sustav će omogućiti pregled popisa upisane djece u skupinama uz filtriranje prema prezimenu, dobnoj skupini, broju bodova i status upisa.
+* FZ-9 – Sustav će omogućiti automatsko generiranje mjesečnih računa na temelju vrste skupine, prisutnosti djeteta i statusa djeteta s teškoćama u razvoju.
 * FZ-13 – Sustav će omogućiti dnevnu evidenciju dolazaka djece po skupinama.
 * FZ-14 – Sustav će omogućiti ograničenje pristupa podacima samo ovlaštenim osobama.
 
@@ -225,13 +225,13 @@ U inicijalnoj verziji softvera bit će realizirani zahtjevi najvišeg i visokog 
 
 
 U budućim verzijama planirana je realizacija preostalih zahtjeva:
-* FZ-5 – Sustav će omogućiti kreiranje i ažuriranje dječjih skupina po određenom kapacitetu.
+* FZ-5 – Sustav će omogućiti kreiranje i ažuriranje dječjih skupina uz definiranje maksimalnog broja djece u svakoj skupini.
 * FZ-7 – Sustav će omogućiti pregled, uređivanje i brisanje osnovnih podataka o zaposlenicima, uključujući dodjelu radnih uloga.
 * FZ-8 – Sustav će omogućiti kreiranje, uređivanje, pregled i brisanje rasporeda rada za svakog zaposlenika.
-* FZ-10 – Sustav će omogućiti automatsko smanjenje iznosa računa za 1 EUR po danu u slučaju da je dijete bilo odsutno.
+* FZ-10 – Sustav će omogućiti automatsko smanjenje iznosa računa za 1 EUR po danu u slučaju da je dijete bilo odsutno tijekom redovitih dana boravka (osim praznika).
 * FZ-11 – Sustav će omogućiti odgojiteljicama unos i pregled bilješki o razvoju svakog djeteta u skupini.
-* FZ-12 – Sustav će omogućiti odgojiteljicama unos mjesečnog plana aktivnosti za skupinu te označavanje stavki kao realiziranih.
-
+* FZ-12 – Sustav će omogućiti odgojiteljicama unos mjesečnog plana aktivnosti za skupinu uključujući aktivnosti poput učenja boja, izrade kostima, pečenja kolača i odlazaka u knjižnicu te označavanje stavki kao realiziranih.
+* FZ-15 – Sustav će omogućiti odgojiteljicama slanje obavijesti roditeljima putem e-maila o aktivnostima u skupini, uključujući planirane aktivnosti (npr. izleti, roditeljski sastanci) i promjene u rasporedu.
 
 ***
 
@@ -248,13 +248,13 @@ U budućim verzijama planirana je realizacija preostalih zahtjeva:
 
 * NFZ-4 – Sustav će biti lokaliziran na hrvatski jezik i koristiti pojmove prilagođene kontekstu dječjeg vrtića.
 
-* NFZ-5 – Sustav će omogućiti unos podataka i navigaciju kroz aplikaciju s minimalnim brojem klikova i jasnim povratnim porukama korisniku.
+* NFZ-5 – Sustav će omogućiti unos podataka i navigaciju kroz aplikaciju s najviše 3 klika za pristup bilo kojoj funkcionalnosti.
 
 
 ## 4.3. Performanse softvera
-* NFZ-6 – Sustav će izvršavati standardne operacije (unos, dohvat, filtriranje, generiranje računa) s prosječnim vremenom odziva do 2 sekunde.
+* NFZ-6 – Sustav će izvršavati standardne operacije (unos, dohvat, filtriranje, generiranje računa) s prosječnim vremenom odziva u rasponu od 1 do 3 sekunde u 95% slučajeva.
 
-* NFZ-7 – Sustav će pohraniti do 200 zapisa djece i zaposlenika bez vidljivog usporavanja performansi.
+* NFZ-7 – Sustav će pohraniti do 200 zapisa djece i zaposlenika uz odziv sustava manji od 3 sekunde za standardne operacije (unos, dohvat, filtriranje)..
 
 * NFZ-8 – Sustav će osigurati točnost obračuna podataka bez gubitka informacija prilikom više uzastopnih izmjena.
 
