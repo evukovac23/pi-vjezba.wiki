@@ -31,6 +31,9 @@ odgojiteljica ima jednu skupinu
 
 
 
+upravljanje - u obrazloženju pregled azuriranje i brisanje bla bla bla
+
+
 
 
 
