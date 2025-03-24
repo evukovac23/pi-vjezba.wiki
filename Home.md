@@ -8,4 +8,15 @@ LABOS NOTES
 
 cijena i kapacitet vrzica u opseg/svrhu
 
+-"upravljanje podacima djece" - detaljnije opisati sto to znaci
+"da se omoguci izmjena..."
+
+način provjere - "Nakon unošenja podataka izmjenjeni podatci su pohranjeni u bazu podataka i promjena je vidljiva"
+
+(ovo je za rangiranje djece po bodovima)
+"usporediti s ocekivanim rezultatima" - koji su to rezultati?
+-moglo bi se dodati da se moze i po skupinama isto rangirati, da se uzima vise kriterija, (ovo je kompleksnije tak da mozda ne)
+
+
+
 
