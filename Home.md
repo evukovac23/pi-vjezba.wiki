@@ -65,9 +65,8 @@ UML dijagrami - dijagram klase, opisivanje projekta kuće ili zgrade
 - veze izmedu sudionika i slucaja koristena, izmedu slucaja koristenja
 - brojnost sa strane nastavnika 1..* (jedan ili vise nastavnika moze predlozit ocjenu na temelju ostvarenih bodova u Evaluation Menadger)
 
-|Tipovi sudionika|
-|-|-|
-|Aktivni (inicira slucaj koristenja, prijava u sustav, evidencija sustava)| Pasivni (sustav inicira, generiranje uvjeta za potpis, bodovna kjestvica) |
-
+Tipovi sudionika
+- Aktivni (inicira slucaj koristenja, prijava u sustav, evidencija sustava)
+- Pasivni (sustav inicira, generiranje uvjeta za potpis, bodovna kjestvica)
 
 
