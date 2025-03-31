@@ -35,6 +35,22 @@ upravljanje - u obrazloženju pregled azuriranje i brisanje bla bla bla
 
 
 
+-------------
+
+
+
+
+
+## Dizajn strukture i ponašanja programskog proizvoda
+
+Visual paradigme program koristit
+UML dijagrami - dijagram klase, opisivanje projekta kuće ili zgrade
+### Strukturni
+* Dijagram klasa
+
+### Dijagrami ponašanja
+
+
 
 
 
