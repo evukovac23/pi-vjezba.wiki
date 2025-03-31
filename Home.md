@@ -54,4 +54,20 @@ UML dijagrami - dijagram klase, opisivanje projekta kuće ili zgrade
 
 
 
+## Use case
+- opis mogućih načina korištenja sustava
+- prikazuje zahtjeve (funkcionalni)
+
+
+- sudionici izvan sustava (kocka)
+- use case (krug), u sredini
+- sudionik s lijeve, naziv ispod,
+- veze izmedu sudionika i slucaja koristena, izmedu slucaja koristenja
+- brojnost sa strane nastavnika 1..* (jedan ili vise nastavnika moze predlozit ocjenu na temelju ostvarenih bodova u Evaluation Menadger)
+
+|Tipovi sudionika|
+|-|-|
+|Aktivni (inicira slucaj koristenja, prijava u sustav, evidencija sustava)| Pasivni (sustav inicira, generiranje uvjeta za potpis, bodovna kjestvica) |
+
+
 
