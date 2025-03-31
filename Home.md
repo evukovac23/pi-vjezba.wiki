@@ -69,4 +69,5 @@ Tipovi sudionika
 - Aktivni (inicira slucaj koristenja, prijava u sustav, evidencija sustava)
 - Pasivni (sustav inicira, generiranje uvjeta za potpis, bodovna kjestvica)
 
-
+Include ukljucuje sustave
+Extend prosiruje sluceje 
