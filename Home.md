@@ -71,3 +71,7 @@ Tipovi sudionika
 
 Include ukljucuje sustave
 Extend prosiruje sluceje 
+
+Nastavnik nemoze generirati pdf ak ne vidi rezultate kontinuiranog pracenja
+
+
