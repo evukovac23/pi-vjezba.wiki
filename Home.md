@@ -1,24 +1,23 @@
-LABOS NOTES
+# LABOS NOTES
 
 
-
--fale cijene
--koristeni dokumenti/aplikacije
--karakteristike korisnika popunit, dodat vise tipa admin, tester?
+- fale cijene
+- koristeni dokumenti/aplikacije
+- karakteristike korisnika popunit, dodat vise tipa admin, tester?
 
 cijena i kapacitet vrzica u opseg/svrhu
 
--"upravljanje podacima djece" - detaljnije opisati sto to znaci
+- "upravljanje podacima djece" - detaljnije opisati sto to znaci
 "da se omoguci izmjena..."
 
 način provjere - "Nakon unošenja podataka izmjenjeni podatci su pohranjeni u bazu podataka i promjena je vidljiva"
 
 (ovo je za rangiranje djece po bodovima)
 "usporediti s ocekivanim rezultatima" - koji su to rezultati?
--moglo bi se dodati da se moze i po skupinama isto rangirati, da se uzima vise kriterija, (ovo je kompleksnije tak da mozda ne)
+- moglo bi se dodati da se moze i po skupinama isto rangirati, da se uzima vise kriterija, (ovo je kompleksnije tak da mozda ne)
 
 
--specifikacije moraju biti ACTUALLY JAKO JEBENO SPECIFICNE
+- specifikacije moraju biti ACTUALLY JAKO JEBENO SPECIFICNE
 
 "Generiranje racuna za različite uvjete (koji su to sve uvjeti) i usporediti s očekivanim iznosom (koji je to iznos?)"
 
