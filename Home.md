@@ -40,14 +40,14 @@ upravljanje - u obrazloženju pregled azuriranje i brisanje bla bla bla
 
 
 
-## Dizajn strukture i ponašanja programskog proizvoda 31/03/2025
+# Dizajn strukture i ponašanja programskog proizvoda 31/03/2025
 
 Visual paradigme program koristit
 UML dijagrami - dijagram klase, opisivanje projekta kuće ili zgrade
-### Strukturni
+## Strukturni
 * Dijagram klasa (class)
 
-### Dijagrami ponašanja
+## Dijagrami ponašanja
 * aktivnosti (activity)
 * slučajeva korištenja (use case)
 * slijeda (sequence)
