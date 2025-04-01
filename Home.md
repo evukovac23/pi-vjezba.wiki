@@ -17,7 +17,7 @@ način provjere - "Nakon unošenja podataka izmjenjeni podatci su pohranjeni u b
 - moglo bi se dodati da se moze i po skupinama isto rangirati, da se uzima vise kriterija, (ovo je kompleksnije tak da mozda ne)
 
 
-- specifikacije moraju biti ACTUALLY JAKO JEBENO SPECIFICNE
+- specifikacije moraju biti ACTUALLY JAKO SPECIFICNE
 
 "Generiranje racuna za različite uvjete (koji su to sve uvjeti) i usporediti s očekivanim iznosom (koji je to iznos?)"
 
