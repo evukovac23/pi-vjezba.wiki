@@ -27,3 +27,14 @@ USE CASE login - sto radi korisnik (unosi podatke, pritisce prijavu, sustav prov
 - lifeline
 - system je klasa, životna crta je isprekidana, dugi kvadrat je aktivacija
 - aktivacija - period u kojem instanca izvržava neku akciju
+
+
+
+### Poruke
+- izmjenjuju se izmedu instanci
+- pune horizontalne strelice
+
+
+### Fragmenti
+-alt i loop
+- alt za grananja (if else uvjeti) 
