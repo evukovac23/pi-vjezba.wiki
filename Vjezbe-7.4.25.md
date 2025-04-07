@@ -16,7 +16,14 @@ USE CASE login - sto radi korisnik (unosi podatke, pritisce prijavu, sustav prov
 ### Razina analize
 - prostor problema i modeliranje interakcije iz perspektive vanjskog sudionika
 - kako ce izgledati nasa aplikacija
--
+- logika aplikacije je na nizim slojevima u aplikacijij, dok se radi dijagram sljeda se razmislja o izgledu aplikacja, koje klase se sastoje, i hijerarhija aplikacije
 
+### Razina dizajna
+- koje klase imamo i kak je komunikacija izmedu njih
+- u pridodnoj vezi s dijagramom klasa
+- za use case se treba znati koja klasa se koristi (Prijava -> imati klasu nastavnika, za SQL upit, za formu)
 
-
+### Životna crta
+- lifeline
+- system je klasa, životna crta je isprekidana, dugi kvadrat je aktivacija
+- aktivacija - period u kojem instanca izvržava neku akciju
