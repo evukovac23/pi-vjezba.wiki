@@ -75,3 +75,18 @@ Extend prosiruje sluceje
 Nastavnik nemoze generirati pdf ak ne vidi rezultate kontinuiranog pracenja
 
 
+
+
+
+# Zadaća 2
+dva slucaja koristenja
+1. -unos prikaza podataka
+2. -bilo koja druga domena
+era dijagram isto radimo
+
+ERD kreiramo  u visual paradigm
+
+
+
+
+
