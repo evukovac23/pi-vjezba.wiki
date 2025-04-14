@@ -87,6 +87,11 @@ era dijagram isto radimo
 ERD kreiramo  u visual paradigm
 
 
+## Dijagram klasa
+-prikazuje objekte i klase
+-pokazati dijelove sustava i veze
+
+
 
 
 
