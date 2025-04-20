@@ -3,7 +3,27 @@
 ## 2.1. Opis slučajeva korištenja
 ![UseCase](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/b603a7eb-bbe0-4111-a1c3-0b54fcda1ac6)
 
-Unutar prikazanog dijagrama slučaja korištenja nalaze se svi prioritetni zahtjevi koji su planirani u početnoj verziji aplikacije. Između "Unos podataka za priajvu studenata" i "Odabiranje jednog menija" imamo vezu `<<include>>` jer se odabiranje jednog menija može provesti samo ukoliko je student prethodno prijavljen u sustav. Također između "Odabiranje jednog menija" i "Ocjenjivanje narudžbe" postoji veza `<<include>>` jer student ne može ocijeniti narudžbu ako nije odabrao i naručio meni. "Ocjenjivanje narudžbe" opisano je s tri funkcionalna zahtjeva koji definiraju ograničenja i uvjete vezane uz ocjenjivanje. Nadalje postoji veza `<<include>>` između "Ocjenjivanje narudžbe" i "Prikazivanje rezultata ocjenjivanja" iz razloga što se prikazivanje rezultata ocjenjivanja ne može izvesti ako narudžbe prethodno nisu ocjenjivane. Naposlijetku postoji veza `<<include>>` između "Unos podataka za prijavu zaposlenika" i "Unos stavki menija" jer vlasnik restorana ima pristup unosu podataka tek nakon što se prijavi u sustav.
+## 2.1. Opis slučajeva korištenja
+
+U prikazanom dijagramu slučajeva korištenja obuhvaćeni su svi funkcionalni zahtjevi koji su identificirani tijekom faze analize, uključujući one od visokog prioriteta (prioriteti 1 i 2) planirane za početnu implementaciju sustava *LittleHorizons*, kao i one srednjeg i nižeg prioriteta predviđene za kasnije verzije aplikacije.
+
+Dijagram prikazuje dva glavna aktera: **Ravnateljica** i **Odgojiteljica**. Svaki od aktera povezan je s odgovarajućim funkcionalnostima koje koristi u svakodnevnom radu, u skladu sa svojim ovlastima.
+
+Veze tipa `<<include>>` označene su između slučajeva korištenja kada je određena funkcionalnost **obvezni dio druge funkcionalnosti**, tj. mora se izvršiti kako bi glavni slučaj korištenja bio potpun. Na primjer:
+
+- **FZ-9 Generiranje mjesečnih računa** `<<include>>` koristi **FZ-13 Evidenciju dolazaka djece**, jer broj dolazaka izravno utječe na iznos računa.
+- Isto tako, **FZ-9** `<<extend>>` koristi **FZ-10 Umanjenje iznosa računa**, jer se ta funkcionalnost aktivira samo ako dijete ima izostanaka.
+
+Također, između **FZ-3 Upis djece u kategorije** i **FZ-4 Prebacivanje djece na listu čekanja** postoji veza `<<include>>` jer je prebacivanje na listu čekanja sastavni dio procesa raspoređivanja djece nakon što se utvrdi da u odgovarajućoj skupini nema slobodnih mjesta. No logičnije je bilo tu funkcionalnost vezati uz **FZ-2 Rangiranje djece**, pa je to ispravljeno – nakon što se djeca rangiraju, sustav utvrđuje koja djeca ne zadovoljavaju uvjete upisa te ih uključuje na listu čekanja.
+
+Veze `<<extend>>` korištene su kada se određeni slučaj korištenja **izvodi samo u posebnim uvjetima**, npr.:
+
+- **FZ-10 Umanjenje iznosa računa** je `<<extend>>` **FZ-9 Generiranje mjesečnih računa**, jer se umanjenje primjenjuje samo ako su ispunjeni uvjeti (odsutnost djeteta tijekom redovnog boravka).
+
+Svi slučajevi korištenja uključuju i **FZ-14 Ograničenje pristupa**, preko `<<include>>` odnosa, jer je to osnovna sigurnosna mjera koja se primjenjuje prije izvođenja bilo koje funkcionalnosti koja koristi osobne podatke.
+
+Dijagram vizualno prikazuje kako su pojedine funkcionalnosti povezane, koje funkcionalnosti dijele logičke cjeline i u kojem kontekstu se aktiviraju. Na taj način služi kao temelj za detaljniju specifikaciju pojedinačnih slučajeva korištenja i njihov dizajn.
+
 ## 2.2. Specifikacija slučaja korištenja - Unos stavki menija
 ### 2.2.1. Detaljna specifikacija - Unos stavki menija
 Kratki opis | Vlasnici studentskog restorana trebaju moći samostalno unositi nove podatke o stavkama dnevnih menija te definirati cijene istih.<br/>
