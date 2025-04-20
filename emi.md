@@ -19,7 +19,7 @@ Unutar prikazanog dijagrama slučaja korištenja nalaze se svi prioritetni zahtj
 | **Iznimke**                           | - Nedostaje neki od obaveznih podataka<br>- Negativan ili prevelik broj bodova<br>- Unesena šifra već postoji (duplikat) |
 | **Stanje sustava nakon pojave iznimke** | Prijava nije pohranjena, sustav prikazuje poruku o grešci               |
 | **Standardni proces**                | 1. Ravnateljica otvara formu za unos prijave<br>2. Sustav prikazuje formu<br>3. Ravnateljica unosi šifru, ime, prezime i bodove<br>4. Sustav validira podatke<br>5. Podaci se šalju repozitoriju<br>6. Repozitorij sprema podatke u bazu i šalje potvrdu<br>7. Sustav prikazuje poruku o uspješnom unosu |
-| **Alternativni procesi**             | A1. Ako validacija ne prođe:<br>– Sustav prikazuje poruku o grešci i unos se ne sprema |
+| **Alternativni procesi**             | A<br> 1. Ako validacija ne prođe:<br> (1-4) Kao i standardni proces <br> (5') Sustav prikazuje poruku o grešci i unos se ne sprema |
 
 ### 2.2.2. Skice ekrana uključenih - Unos stavki menija
 ![SkicaUnos1](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/89823bca-98d4-4a4e-83b4-08fd9394f617)
