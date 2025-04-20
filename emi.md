@@ -6,21 +6,21 @@
 Unutar prikazanog dijagrama slučaja korištenja nalaze se svi prioritetni zahtjevi koji su planirani u početnoj verziji aplikacije. Između "Unos podataka za priajvu studenata" i "Odabiranje jednog menija" imamo vezu `<<include>>` jer se odabiranje jednog menija može provesti samo ukoliko je student prethodno prijavljen u sustav. Također između "Odabiranje jednog menija" i "Ocjenjivanje narudžbe" postoji veza `<<include>>` jer student ne može ocijeniti narudžbu ako nije odabrao i naručio meni. "Ocjenjivanje narudžbe" opisano je s tri funkcionalna zahtjeva koji definiraju ograničenja i uvjete vezane uz ocjenjivanje. Nadalje postoji veza `<<include>>` između "Ocjenjivanje narudžbe" i "Prikazivanje rezultata ocjenjivanja" iz razloga što se prikazivanje rezultata ocjenjivanja ne može izvesti ako narudžbe prethodno nisu ocjenjivane. Naposlijetku postoji veza `<<include>>` između "Unos podataka za prijavu zaposlenika" i "Unos stavki menija" jer vlasnik restorana ima pristup unosu podataka tek nakon što se prijavi u sustav.
 ## 2.2. Specifikacija slučaja korištenja - Unos stavki menija
 ### 2.2.1. Detaljna specifikacija - Unos stavki menija
-Kratki opis | Vlasnici studentskog restorana trebaju moći samostalno unositi nove podatke o stavkama dnevnih menija te definirati cijene istih.<br/>
-Sudionici | Vlasnik<br/>
-Okidači | Vlasnik pristupa formi za unos podataka o dnevnim menijima<br/>
-Preduvjet | Vlasnik je prijavljen u sustav<br/>
-Stanje sustava nakon uspješnoj izvršenja | Podatci su pohranjeni i vidljivi u aplikaciji<br/>
-Iznimke | Unos nedozvoljenih znakova<br/>
-Standardni proces | (1) Vlasnik pristupa formi za unos podataka o dnevnim menijima <br/> (2) Sustav prikazuje formu za unos podataka <br/>
-(3) Vlasnik unosi podatke o dnevnim menijima <br/>
-(4) Sustav preuzima unesene podatke <br/>
-(5) Sustav provjerava ispravnost unesenih podataka <br/>
-(6) Podatci su pohranjeni i vidljivi u sustavu <br/>
-(7) Sustav šalje poruku o uspješnosti unosa <br/>
-Alternativni procesi | (1-5) kao i standarsni proces <br/>
-(6) Podatci nisu pohranjeni <br/>
-(7) Sustav šalje poruku o neispravnom unosu<br/>
+### Opis slučaja korištenja – FZ-1: Unos prijave djeteta
+
+| **Naziv**                             | **Opis**                                                                 |
+|--------------------------------------|--------------------------------------------------------------------------|
+| **Naziv**                             | Unos prijave djeteta                                                     |
+| **Kratki opis**                       | Ravnateljica unosi prijavu djeteta s jedinstvenom šifrom, imenom, prezimenom i brojem bodova. |
+| **Sudionici**                         | Ravnateljica                                                             |
+| **Okidači**                           | Ravnateljica otvara formu za unos prijave                                |
+| **Preduvjet**                         | Ravnateljica mora biti prijavljena u sustav                              |
+| **Stanje sustava nakon uspješnog izvršenja** | Prijava je uspješno spremljena u bazu podataka                            |
+| **Iznimke**                           | - Nedostaje neki od obaveznih podataka<br>- Negativan ili prevelik broj bodova<br>- Unesena šifra već postoji (duplikat) |
+| **Stanje sustava nakon pojave iznimke** | Prijava nije pohranjena, sustav prikazuje poruku o grešci               |
+| **Standardni proces**                | 1. Ravnateljica otvara formu za unos prijave<br>2. Sustav prikazuje formu<br>3. Ravnateljica unosi šifru, ime, prezime i bodove<br>4. Sustav validira podatke<br>5. Podaci se šalju repozitoriju<br>6. Repozitorij sprema podatke u bazu i šalje potvrdu<br>7. Sustav prikazuje poruku o uspješnom unosu |
+| **Alternativni procesi**             | A1. Ako validacija ne prođe:<br>– Sustav prikazuje poruku o grešci i unos se ne sprema |
+
 ### 2.2.2. Skice ekrana uključenih - Unos stavki menija
 ![SkicaUnos1](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/89823bca-98d4-4a4e-83b4-08fd9394f617)
 ![SkicaUnos](https://github.com/foivz/pi2024-zadace-ppazin/assets/162181687/c2151f0e-07e6-4ab7-b4ae-45ecec17060b)
